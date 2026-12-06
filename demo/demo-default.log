@@ -1,0 +1,7 @@
+Loaded demo/demo.csv: 24000 samples, 120 epochs, 55 features
+Models: regression=linear classification=logistic seed=42
+Model defaults: MLP hidden_layer_sizes=(100,) max_iter=1000; SVR kernel=rbf C=1.0 epsilon=0.1; SVC kernel=rbf C=1.0; logistic max_iter=1000
+Regression (linear): MSE=0.0053 R-squared=0.9807
+Classification (logistic): accuracy=1.0000 precision=1.0000 recall=1.0000 F1=1.0000
+Saved models to demo/models.pkl
+Reloaded models from demo/models.pkl; predictions identical after reload: True

@@ -1,0 +1,16 @@
+05:07:29 GUI launched: Classification and Regression of Human Consciousness with AI
+05:07:30 load demo CSV: ok
+05:07:31 screenshot saved: 01-main-loaded.png
+05:07:31 run started (defaults: all features, linear + logistic)
+05:07:35 run complete: MSE=0.0053 R2=0.9807 accuracy=1.0000 F1=1.0000
+05:07:35 screenshot saved: 02-main-results.png
+05:07:36 save models: ok
+05:07:36 reload models: ok
+05:07:38 EEG signals window opened
+05:07:39 screenshot saved: 03-signals.png
+05:07:42 features window opened
+05:07:44 screenshot saved: 04-features.png
+05:07:46 evaluations window opened
+05:07:47 screenshot saved: 05-evaluations.png
+05:07:47 stop requested (cooperative flag set); quitting cleanly
+05:07:48 GUI smoke test finished cleanly
