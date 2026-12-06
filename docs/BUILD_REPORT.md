@@ -129,9 +129,15 @@ article text alone. Not a blocker. Recorded in the README.
 
 ## Fresh-clone verification
 
-Cloned the published repo into a clean directory, created a fresh venv,
-installed from requirements.txt, ran the full test suite green, and
-ran the CLI demo. Results recorded below after the release step.
+Cloned the published repo into a clean directory (/tmp/ssvr-brainbot-verify),
+created a fresh venv, installed from requirements.txt, ran the full test
+suite green, and ran the CLI demo. Verified December 5, 2026:
+
+- `python -m pytest tests/ -q`: 25 passed in 63.59s.
+- `python -m brainbot.cli --csv demo/demo.csv`: Regression (linear)
+  MSE 0.0053, R-squared 0.9807; Classification (logistic) accuracy 1.0000,
+  precision 1.0000, recall 1.0000, F1 1.0000. Identical to the recorded
+  demo run. Fresh-clone verification passes.
 
 ## What is left UNPROVEN
 
